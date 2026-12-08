@@ -1,0 +1,13 @@
+#!/usr/bin/env php
+<?php
+/**
+ * Console Rascof :  php rascof help
+ */
+if (PHP_SAPI !== 'cli') {
+    exit('Ce script se lance en ligne de commande : php rascof help');
+}
+
+require __DIR__ . '/core/bootstrap.php';
+require CORE . '/cli.php';
+
+exit(cli_main($argv));

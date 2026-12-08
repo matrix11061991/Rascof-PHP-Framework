@@ -1,0 +1,4 @@
+/* Vos styles. Bootstrap 5 est chargé avant ce fichier. */
+body { background-color: var(--bs-body-bg); }
+.navbar-brand { letter-spacing: .02em; }
+form[data-confirm] button { cursor: pointer; }
